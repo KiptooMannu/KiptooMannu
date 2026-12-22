@@ -274,7 +274,7 @@ I treat every project as a small system, not a pile of files. Roughly, this is t
 <!-- PROJECTS:START -->
 <!-- This block is regenerated automatically - do not edit by hand, your edits will be overwritten on the next run. -->
 
-> Ranked by commits pushed in the last 90 days - regenerated 2026-12-21
+> Ranked by commits pushed in the last 90 days - regenerated 2026-12-22
 
 ### #1 - KiptooMannu
 
@@ -292,11 +292,29 @@ Config files for my GitHub profile.
 
 </div>
 
-![Commits (90d)](https://img.shields.io/badge/Commits%20(90d)-327-6E40C9?style=flat-square) ![Language](https://img.shields.io/badge/Language-JavaScript-2d2d44?style=flat-square)
+![Commits (90d)](https://img.shields.io/badge/Commits%20(90d)-324-6E40C9?style=flat-square) ![Language](https://img.shields.io/badge/Language-JavaScript-2d2d44?style=flat-square)
 ![config](https://img.shields.io/badge/config-topic-2d2d44?style=flat-square) ![github-config](https://img.shields.io/badge/github-config-topic-2d2d44?style=flat-square)
 ---
 
-### #2 - Kapsomoita-Church-Website
+### #2 - saloon-booking-system
+
+No description set on this repo yet.
+
+<div align="left">
+
+[![Source](https://img.shields.io/badge/Source-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KiptooMannu/saloon-booking-system)
+
+[![Stars](https://img.shields.io/github/stars/KiptooMannu/saloon-booking-system?style=flat-square&color=6E40C9&label=Stars)](https://github.com/KiptooMannu/saloon-booking-system/stargazers)
+[![Forks](https://img.shields.io/github/forks/KiptooMannu/saloon-booking-system?style=flat-square&color=6E40C9&label=Forks)](https://github.com/KiptooMannu/saloon-booking-system/network/members)
+[![Last Commit](https://img.shields.io/github/last-commit/KiptooMannu/saloon-booking-system?style=flat-square&color=6E40C9&label=Last%20Commit)](https://github.com/KiptooMannu/saloon-booking-system/commits)
+[![Issues](https://img.shields.io/github/issues/KiptooMannu/saloon-booking-system?style=flat-square&color=6E40C9&label=Open%20Issues)](https://github.com/KiptooMannu/saloon-booking-system/issues)
+
+</div>
+
+![Commits (90d)](https://img.shields.io/badge/Commits%20(90d)-9-6E40C9?style=flat-square) ![Language](https://img.shields.io/badge/Language-TypeScript-2d2d44?style=flat-square)
+---
+
+### #3 - Kapsomoita-Church-Website
 
 No description set on this repo yet.
 
@@ -315,7 +333,7 @@ No description set on this repo yet.
 ![Commits (90d)](https://img.shields.io/badge/Commits%20(90d)-8-6E40C9?style=flat-square) ![Language](https://img.shields.io/badge/Language-TypeScript-2d2d44?style=flat-square)
 ---
 
-### #3 - Portfolio
+### #4 - Portfolio
 
 💻 A curated showcase of my programming projects and technical capabilities 🎨 Designed with clean aesthetics and responsive performance 🚀 Features my original code implementations 📱 Optimized for seamless viewing across all devices ✨ Continuously updated with new skills and accomplishments
 
